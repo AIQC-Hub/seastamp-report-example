@@ -12,7 +12,7 @@ it as-is with GitHub Pages (a `.nojekyll` is included).
 
 Regions in this build: arctic baltic mediterranean.
 
-Generated on 2026-11-29.
+Generated on 2026-11-30.
 
 ## Citation
 
